@@ -1,0 +1,145 @@
+{
+  "ticket": "DP-SHADOW-RC-DEPLOY-01",
+  "previous_rc": "DP-SHADOW-RELEASE-CANDIDATE-01",
+  "date_local_cst": "2026-12-14",
+  "environment": {
+    "host": "C20250911656124",
+    "ssh": "root@45.152.65.188:53227",
+    "os": "Debian 13 (6.12.41+deb13-amd64)",
+    "service": "dp-shadow.service"
+  },
+  "repo": {
+    "path": "D:\\dev\\projects\\deep-prediction",
+    "head": "af7eaa08c3b99247fe9927ec971bd3ed86daee04",
+    "branch": "main",
+    "upstream": "origin/main",
+    "ahead": 34,
+    "behind": 0,
+    "staged": 0,
+    "tracked_modified": 57,
+    "untracked": 458,
+    "dirty": true,
+    "git_actions_this_round": "none: no add / commit / push / clean"
+  },
+  "approved_rc": {
+    "sha256": "483d38f27c00f6755b57b186ca4c3f0c061bfa883cb28e88aad7f323fa22dd4f",
+    "size_bytes": 31965792,
+    "elf": "ELF64 x86-64 static-pie musl; no PT_INTERP; DT_NEEDED count 0",
+    "build_id": "6388a888d2894c23e80d172d0d8056c1ec40da11"
+  },
+  "deploy": {
+    "target_binary_path": "/usr/local/bin/deep-prediction-shadow",
+    "installed_sha256": "483d38f27c00f6755b57b186ca4c3f0c061bfa883cb28e88aad7f323fa22dd4f",
+    "installed_size_bytes": 31965792,
+    "old_pid": 2183157,
+    "new_pid": 2210016,
+    "n_restarts": 0,
+    "active_state": "active",
+    "sub_state": "running",
+    "memory_current_bytes": 34983936,
+    "memory_peak_bytes": 44212224,
+    "memory_high": "96M",
+    "memory_max": "128M",
+    "memory_swap_max": "64M",
+    "restart_count_this_round": 1,
+    "unit_fingerprint_env": {
+      "DP_GIT_COMMIT": "af7eaa08c3b99247fe9927ec971bd3ed86daee04",
+      "DP_SOURCE_DIRTY": "true"
+    },
+    "execstart_unchanged": true,
+    "shadow_interval": "5m BTC"
+  },
+  "new_run": {
+    "run_id": "20261214-144804-082badaa045b",
+    "dir": "/var/lib/deep-prediction-shadow/runs/20261214-144804-082badaa045b",
+    "manifest": {
+      "binary_sha256": "483d38f27c00f6755b57b186ca4c3f0c061bfa883cb28e88aad7f323fa22dd4f",
+      "git_commit": "af7eaa08c3b99247fe9927ec971bd3ed86daee04",
+      "source_dirty": true,
+      "strategy_version": "twap-fair-d37198606cb5",
+      "config_hash": "1417bdb18b60",
+      "schema_version": 1,
+      "started_at": "2026-12-14T14:48:04.706+00:00",
+      "ended_at": null,
+      "status": "running"
+    },
+    "settled_trades": 0,
+    "trades_file_present": false
+  },
+  "protected_objects": {
+    "dp_live": { "active_state": "failed", "sub_state": "failed", "main_pid": 0, "changed": false },
+    "kill_switch": { "engaged": true, "checksum": "20e1f18652bd9d5a735349fc433367df0c88753ff656175e434490a1f08e3b69", "changed": false },
+    "legacy_ledger": {
+      "trades_lines": 655,
+      "trades_size_bytes": 842627,
+      "state_size_bytes": 103105,
+      "status_size_bytes": 11515,
+      "content_hash_verified": false,
+      "note": "backup recorded sizes and trades line count only; legacy state/status content hash not snapshotted"
+    }
+  },
+  "backup": {
+    "dir": "/var/backups/dp-shadow-20261214-224413",
+    "artifacts": {
+      "deep-prediction-shadow.prev": "f72311110d3545c70919867bb52229d9b55bdf0ec897965d5103a93c7a521809",
+      "dp-shadow.service.orig": "2978f85159c585665cc9b70769a547be3aeb0acb6c938e9a278cce33b1de0aa4",
+      "deep-prediction.env": "e7576ca9965a88a649d74f665d877becf0040b21c5cdec5b73c5449e53633941",
+      "deep-prediction-live.env": "3884d9e8bf1262522d9d8782831088f3cbe5b941fdf99175bd325f88db73ead0"
+    }
+  },
+  "local_mirror": {
+    "root": "data/local-shadow",
+    "sync_manifest_present": true,
+    "published_runs": [],
+    "incoming_leftover": false,
+    "failed_candidate": {
+      "run_id": "20261214-144804-082badaa045b",
+      "status": "failed",
+      "record_count": 0,
+      "manifest_started_at": "2026-12-14T14:48:04.706+00:00",
+      "strategy_version": "twap-fair-d37198606cb5",
+      "config_hash": "1417bdb18b60",
+      "error": "records 文件缺失（shadow_trades.jsonl）"
+    },
+    "blocker": "validator requires a trades records file; a fresh run with zero settled trades cannot be published under current code; no code changed this round",
+    "local_release_cli": {
+      "sha256": "e0f9f46eab84f6ba8d3319fde495e2fcba3c55eea14a555d6281fcaef79757b6",
+      "size_bytes": 25259008,
+      "target": "windows-msvc"
+    }
+  },
+  "tests": {
+    "core_shadow_sync": {
+      "command": "cargo test --lib shadow_sync -- --test-threads=1",
+      "passed": 9,
+      "failed": 0,
+      "ignored": 0,
+      "log": "logs/core-shadow-sync-test.log"
+    },
+    "desktop": { "rebuilt": false, "ran": false, "note": "GPUI not launched this round; visual/selection verification deferred to first publishable production run" }
+  },
+  "boundary": {
+    "ssh_allowed": true,
+    "no_dp_live_touch": true,
+    "no_kill_switch_release": true,
+    "no_credentials": true,
+    "no_real_orders": true,
+    "no_strategy_price_fee_pnl_change": true,
+    "no_legacy_ledger_migration_or_overwrite": true,
+    "no_git_add_commit_push": true
+  },
+  "evidence_repo": {
+    "url": "https://github.com/linx2568/dp-shadow-rc-deploy-01-evidence",
+    "branch": "main",
+    "raw_pinned_baseline": "https://raw.githubusercontent.com/linx2568/dp-shadow-rc-deploy-01-evidence/<commit-sha>/<path>",
+    "note": "branch raw URL can lag the CDN; commit-pinned raw and the contents API were verified byte-identical to SHA256SUMS; final commit SHA is reported in the delivery message"
+  },
+  "evidence": [
+    { "path": "REPORT.md", "sha256": "3298bc551a58af4345ccb7c26d196ea9f622e80f8ced846f8b90cb95ff1c273f", "size": 15136, "level": "CODE_REVIEW" },
+    { "path": "logs/collect-remote.txt", "sha256": "8f822b3a18497d25204865bc8f78f545ed1fe64e77218db389ef4d0d61d778a6", "size": 3902, "level": "LIVE_VENUE" },
+    { "path": "logs/sync-manifest.local.json", "sha256": "7a3fa9a94cceb1a421371a75c5d49206c2bbafcf4dfa1d610a62ba04fb648d62", "size": 525, "level": "UNIT" },
+    { "path": "logs/cli-build.log", "sha256": "d870a03c57626b8a8b1bde93097a478a80bc23de27d9342b2335118fc2bcc4ce", "size": 1443, "level": "UNIT" },
+    { "path": "logs/core-shadow-sync-test.log", "sha256": "25b98b23d9ba17c8ae007c2d2b4fcde7bc77acf07457bd6745ebd66c799e837c", "size": 4241, "level": "UNIT" },
+    { "path": "logs/git-status.txt", "sha256": "635dcecc3129e6364df2d1df49815db828173c2bf89e3e67384cc7bc8d641fa4", "size": 7287, "level": "UNIT" }
+  ]
+}

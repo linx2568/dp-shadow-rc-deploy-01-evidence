@@ -1,0 +1,106 @@
+warning: unused import: `Rounding`
+    --> crates\core\src\shadow_evidence.rs:1214:33
+     |
+1214 |     use crate::money::{Decimal, Rounding};
+     |                                 ^^^^^^^^
+     |
+     = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `crate::strategy_late::VENUE_SHARE_DP`
+    --> crates\core\src\shadow_evidence.rs:1215:9
+     |
+1215 |     use crate::strategy_late::VENUE_SHARE_DP;
+     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: variable does not need to be mutable
+    --> crates\core\src\fidelity.rs:1950:13
+     |
+1950 |         let mut times_all = times.clone();
+     |             ----^^^^^^^^^
+     |             |
+     |             help: remove this `mut`
+     |
+     = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `kind`
+    --> crates\core\src\fidelity.rs:1991:14
+     |
+1991 |         for (kind, ts) in &mut per_kind {
+     |              ^^^^ help: if this is intentional, prefix it with an underscore: `_kind`
+     |
+     = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: variable does not need to be mutable
+    --> crates\core\src\fidelity.rs:2962:13
+     |
+2962 |         let mut print_hist =
+     |             ----^^^^^^^^^^
+     |             |
+     |             help: remove this `mut`
+
+warning: variable `pre_init_total` is assigned to, but never used
+    --> crates\core\src\fidelity.rs:2660:13
+     |
+2660 |         let mut pre_init_total = 0usize;
+     |             ^^^^^^^^^^^^^^^^^^
+     |
+     = note: consider using `_pre_init_total` instead
+
+warning: value assigned to `pre_init_total` is never read
+    --> crates\core\src\fidelity.rs:2788:21
+     |
+2788 |                     pre_init_total += 1;
+     |                     ^^^^^^^^^^^^^^^^^^^
+     |
+     = help: maybe it is overwritten before being read?
+     = note: `#[warn(unused_assignments)]` (part of `#[warn(unused)]`) on by default
+
+warning: variable does not need to be mutable
+     --> crates\core\src\shadow.rs:12807:13
+      |
+12807 |         let mut warm = dp10a_warm_engine(&path, start_s);
+      |             ----^^^^
+      |             |
+      |             help: remove this `mut`
+
+warning: variable does not need to be mutable
+     --> crates\core\src\shadow.rs:12829:13
+      |
+12829 |         let mut warm = dp10a_warm_engine(&path, start_s);
+      |             ----^^^^
+      |             |
+      |             help: remove this `mut`
+
+warning: variable does not need to be mutable
+     --> crates\core\src\shadow.rs:12847:13
+      |
+12847 |         let mut warm = dp10a_warm_engine(&path, start_s);
+      |             ----^^^^
+      |             |
+      |             help: remove this `mut`
+
+warning: function `archive_book` is never used
+     --> crates\core\src\shadow.rs:13369:8
+      |
+13369 |     fn archive_book(shapes: &[&[(f64, f64)]], idx: usize) -> replay::Book {
+      |        ^^^^^^^^^^^^
+      |
+      = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `deep-prediction` (lib test) generated 11 warnings (run `cargo fix --lib -p deep-prediction --tests` to apply 8 suggestions)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.95s
+     Running unittests src\lib.rs (target\debug\build\deep-prediction/b49a7d9555f5dbe4\out\deep_prediction-b49a7d9555f5dbe4.exe)
+
+running 9 tests
+test shadow_sync::tests::corrupt_manifest_is_not_published ... ok
+test shadow_sync::tests::different_strategy_versions_are_kept_separate ... ok
+test shadow_sync::tests::failed_sync_keeps_last_good_mirror_and_marks_previous_good ... ok
+test shadow_sync::tests::first_failure_retains_candidate_provenance_from_source_manifest ... ok
+test shadow_sync::tests::newer_run_with_fewer_records_is_published ... ok
+test shadow_sync::tests::resync_absorbs_appended_trades ... ok
+test shadow_sync::tests::source_appended_record_mid_copy_is_rejected_and_old_mirror_kept ... ok
+test shadow_sync::tests::staging_directory_is_never_published_as_a_run ... ok
+test shadow_sync::tests::truncated_jsonl_tail_is_not_published ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 835 filtered out; finished in 0.24s
+

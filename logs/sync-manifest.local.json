@@ -1,0 +1,17 @@
+{
+  "updated_at": "2026-12-14T14:57:04.720030800+00:00",
+  "runs": {
+    "20261214-144804-082badaa045b": {
+      "run_id": "20261214-144804-082badaa045b",
+      "status": "failed",
+      "last_synced_at": null,
+      "previous_good_at": null,
+      "record_count": 0,
+      "last_record_time": null,
+      "manifest_started_at": "2026-12-14T14:48:04.706+00:00",
+      "strategy_version": "twap-fair-d37198606cb5",
+      "config_hash": "1417bdb18b60",
+      "error": "records 文件缺失（shadow_trades.jsonl）"
+    }
+  }
+}

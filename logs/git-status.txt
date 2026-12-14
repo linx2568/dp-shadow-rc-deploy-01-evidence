@@ -1,0 +1,185 @@
+HEAD=af7eaa08c3b99247fe9927ec971bd3ed86daee04
+branch=main
+ahead_behind=0	34
+staged=0
+modified=57
+untracked=458
+dirty=yes
+
+## main...origin/main [ahead 34]
+ M AGENTS.md
+ M crates/cli/src/exec_cmd.rs
+ M crates/cli/src/main.rs
+ M crates/core/src/admission.rs
+ M crates/core/src/backtest.rs
+ M crates/core/src/clock.rs
+ M crates/core/src/collector.rs
+ M crates/core/src/execution/executor.rs
+ M crates/core/src/execution/live_runner.rs
+ M crates/core/src/execution/mod.rs
+ M crates/core/src/execution/paper.rs
+ M crates/core/src/execution/sdk_submitter.rs
+ M crates/core/src/execution/session_envelope.rs
+ M crates/core/src/execution/session_issue.rs
+ M crates/core/src/execution/session_key/auth.rs
+ M crates/core/src/execution/session_key/batch.rs
+ M crates/core/src/execution/session_key/identity.rs
+ M crates/core/src/execution/session_key/lifecycle.rs
+ M crates/core/src/execution/session_key/mod.rs
+ M crates/core/src/execution/session_key/protocol.rs
+ M crates/core/src/execution/session_key/tests.rs
+ M crates/core/src/execution/session_key/transport.rs
+ M crates/core/src/execution/session_signer_tests.rs
+ M crates/core/src/fidelity.rs
+ M crates/core/src/gamma.rs
+ M crates/core/src/history_query.rs
+ M crates/core/src/http.rs
+ M crates/core/src/http_server.rs
+ M crates/core/src/label_backfill.rs
+ M crates/core/src/labels.rs
+ M crates/core/src/lib.rs
+ M crates/core/src/lineage.rs
+ M crates/core/src/live/history.rs
+ M crates/core/src/recorder.rs
+ M crates/core/src/recording_api.rs
+ M crates/core/src/refdata.rs
+ M crates/core/src/reference.rs
+ M crates/core/src/replay_query.rs
+ M crates/core/src/settlement.rs
+ M crates/core/src/shadow.rs
+ M crates/core/src/storage.rs
+ M crates/core/src/strategy.rs
+ M crates/core/src/strategy_late.rs
+ M crates/core/src/sweep.rs
+ M crates/core/src/synthetic_ref.rs
+ M crates/core/src/vps_monitor.rs
+ M crates/core/src/wallet.rs
+ M crates/core/src/ws.rs
+ M desktop/Cargo.lock
+ M desktop/Cargo.toml
+ M desktop/src/jobs.rs
+ M desktop/src/main.rs
+ M desktop/src/state.rs
+ M desktop/src/theme.rs
+ M desktop/src/views_archive.rs
+ M desktop/src/views_backtest.rs
+ M desktop/src/views_monitor.rs
+?? %TEMP%/
+?? crates/core/examples/
+?? crates/core/src/generation.rs
+?? crates/core/src/run_id.rs
+?? crates/core/src/shadow_evidence.rs
+?? crates/core/src/shadow_sync.rs
+?? desktop/src/decision_page.rs
+?? desktop/src/eventlog.rs
+?? desktop/src/frames.rs
+?? desktop/src/heat_grid.rs
+?? desktop/src/panorama.rs
+?? desktop/src/shadow_ledger.rs
+?? desktop/src/sidebar_path.rs
+?? desktop/src/ui_tests.rs
+?? desktop/src/views_diag.rs
+?? desktop/src/views_live.rs
+?? desktop/src/views_overview.rs
+?? desktop/src/views_replay.rs
+?? desktop/src/views_shadow.rs
+?? docs/DESKTOP-01-REPORT.md
+?? docs/DESKTOP-01-TOOLCHAIN.md
+?? docs/DESKTOP-01R-REPORT.md
+?? docs/DESKTOP-02-PHASE-A.md
+?? docs/DESKTOP-02R-REPORT.md
+?? docs/DESKTOP-03A-REPORT.md
+?? docs/DESKTOP-03B-REPORT.md
+?? docs/DP-DESKTOP-03A-git-stat.txt
+?? docs/DP-DESKTOP-03A-worktree.diff
+?? docs/DP-DESKTOP-03A.patch
+?? docs/DP-DESKTOP-03B-git-stat.txt
+?? docs/DP-DESKTOP-03B.patch
+?? docs/DP-DESKTOP-04-REPORT.md
+?? docs/DP-DESKTOP-04R-REPORT.md
+?? docs/DP-DESKTOP-05-REPORT.md
+?? docs/DP-DEV-OPS-01-REPORT.md
+?? docs/DP-DEV-OPS-01-evidence.zip
+?? docs/DP-DEV-OPS-01-git-status.txt
+?? docs/DP-DEV-OPS-01.patch
+?? docs/DP-DEV-OPS-02-REPORT.md
+?? docs/DP-DEV-OPS-02-agents-section.md
+?? docs/DP-DEV-OPS-02-evidence.zip
+?? docs/DP-DEV-OPS-02-git-diff.txt
+?? docs/DP-DEV-OPS-02-git-status.txt
+?? docs/DP-DEV-OPS-03-REPORT.md
+?? docs/DP-LIVE-10C-REPORT.md
+?? docs/DP-RESEARCH-01-MANIFEST.json
+?? docs/DP-RESEARCH-01-REPORT.md
+?? docs/DP-RESEARCH-01-charts/
+?? docs/DP-RESEARCH-01-data-dictionary.md
+?? docs/DP-RESEARCH-01-decisions.csv
+?? docs/DP-RESEARCH-01-summary.json
+?? docs/DP-RESEARCH-02-LIVE-READINESS.md
+?? docs/DP-RESEARCH-02-MANIFEST.json
+?? docs/DP-RESEARCH-02-PREREGISTRATION.json
+?? docs/DP-RESEARCH-02-PREREGISTRATION.md
+?? docs/DP-RESEARCH-02-REPORT.md
+?? docs/DP-RESEARCH-02-data-dictionary.md
+?? docs/DP-RESEARCH-02-decisions.csv
+?? docs/DP-RESEARCH-02-summary.json
+?? docs/DP-SHADOW-CURRENT-RUN-AND-ARCHIVE-01-REPORT.md
+?? docs/DP-SHADOW-EXECUTION-AUDIT-02-MANIFEST.json
+?? docs/DP-SHADOW-EXECUTION-AUDIT-02-REPORT.md
+?? docs/DP-SHADOW-EXECUTION-AUDIT-02-data-dictionary.md
+?? docs/DP-SHADOW-EXECUTION-AUDIT-02-provenance.csv
+?? docs/DP-SHADOW-EXECUTION-AUDIT-02-summary.json
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-01-MANIFEST.json
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-01-REPORT.md
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-01-TEST-REPORT.md
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-01-data-dictionary.md
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-01-record-sample.json
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-01-schema.json
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02A-MANIFEST.json
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02A-R1-MANIFEST.json
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02A-R1-REPORT.md
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02A-R1-SAMPLE.json
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02A-R1-comparison.tsv
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02A-R1-data-dictionary.md
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02A-R1-schema.json
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02A-R2-FIN-MANIFEST.json
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02A-R2-FIN-REPORT.md
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02A-R2-FIN-SAMPLE.json
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02A-R2-FIN-data-dictionary.md
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02A-R2-FIN-schema.json
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02A-R2-FIN-shadow-rs-delta.rs
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02A-R2-MANIFEST.json
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02A-R2-R1-MANIFEST.json
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02A-R2-R1-REPORT.md
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02A-R2-R1-SAMPLE.json
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02A-R2-R1-data-dictionary.md
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02A-R2-R1-schema.json
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02A-R2-R1-shadow-rs-delta.rs
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02A-R2-REPORT.md
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02A-R2-SAMPLE.json
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02A-R2-schema.json
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02A-R2-shadow-rs-delta.txt
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02A-REPORT.md
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02A-SAMPLE.json
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02A-data-dictionary.md
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02A-regression.json
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02A-schema.json
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02B-GENERATION-FLOW.md
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02B-MANIFEST.json
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02B-REPORT.md
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02B-SAMPLE.json
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02B-code-delta.rs
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02B-data-dictionary.md
+?? docs/DP-SHADOW-EXECUTION-EVIDENCE-02B-schema.json
+?? docs/DP-SHADOW-GENERATION-SAFETY-01-MANIFEST.json
+?? docs/DP-SHADOW-GENERATION-SAFETY-01-REPORT.md
+?? docs/DP-SHADOW-GENERATION-SAFETY-01-VERIFICATION.json
+?? docs/DP-SHADOW-PNL-AUDIT-01-MANIFEST.json
+?? docs/DP-SHADOW-PNL-AUDIT-01-REPORT.md
+?? docs/DP-SHADOW-PNL-AUDIT-01-data-dictionary.md
+?? docs/DP-SHADOW-PNL-AUDIT-01-decisions.csv
+?? docs/DP-SHADOW-PNL-AUDIT-01-summary.json
+?? docs/DP-SHADOW-RUN-ISOLATION-01-REPORT.md
+?? docs/LIVE-10B-SHADOW-START.md
+?? docs/screenshots/
+?? tools/
